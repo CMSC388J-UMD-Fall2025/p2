@@ -1,10 +1,10 @@
 # P2: First Flask App - Poke-Info
 
-**Assigned**: February 2
+**Assigned**: Septembr 23
 
-**Due**: February 16, 11:59 PM
+**Due**: September 28, 11:59 PM
 
-**Late Deadline**: February 19, 11:59 PM
+**Late Deadline**: October 1, 11:59 PM
 
 ## Description
 
