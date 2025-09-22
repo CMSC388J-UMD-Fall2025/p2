@@ -1,6 +1,6 @@
 # P2: First Flask App - Poke-Info
 
-**Assigned**: Septembr 23
+**Assigned**: September 23
 
 **Due**: September 28, 11:59 PM
 
